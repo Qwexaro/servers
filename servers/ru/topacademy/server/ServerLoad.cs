@@ -1,15 +1,15 @@
-﻿using ru.topacademy.server.sctructures.day_load;
+﻿using ru.topacademy.server.sctructures.weak_load;
 
 namespace ru.topacademy.server
 {
     class ServerLoad
     {
-        private List<DayLoad> dayLoads = new List<DayLoad>();
+        private List<WeakLoad> weakLoads = new List<WeakLoad>();
 
-        public void addDay(DateTime date, int load) { dayLoads.Add(new DayLoad(date, load)); }
+        public void addDay(DateTime date, int load) { weakLoads.Add(new WeakLoad(date, load)); }
 
-        public DateTime[] getDates() { return dayLoads.ConvertAll(x => x.date).ToArray(); }
+        public DateTime[] getDates() { return weakLoads.ConvertAll(x => x.date).ToArray(); }
 
-        public double[] getLoads() { return dayLoads.ConvertAll(x => (double)x.load).ToArray(); }
+        public double[] getLoads() { return weakLoads.ConvertAll(x => (double)x.load).ToArray(); }
     }
 }

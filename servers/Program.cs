@@ -12,7 +12,9 @@ namespace servers
 
             var rand = new Random();
 
-            for(int i = 1; i < 7; i++) sl.addDay(DateTime.Now + new TimeSpan(i, 0, 0, 0), rand.Next(100));
+            //for(int i = 1; i < 7; i++) sl.addDay(DateTime.Now + new TimeSpan(i, 0, 0, 0), rand.Next(100));
+
+
 
             var myPlot = new Plot();
 
@@ -24,9 +26,9 @@ namespace servers
             
             myPlot.Axes.DateTimeTicksBottom();
 
-            myPlot.SavePng("demo.png", 1400, 1300);
+            myPlot.SavePng("weather_forecast.png", 1400, 1300);
 
-            Process.Start(new ProcessStartInfo("demo.png") { UseShellExecute = true });
+            Process.Start(new ProcessStartInfo("weather_forecast.png") { UseShellExecute = true });
         }
     }
 }
