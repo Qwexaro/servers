@@ -22,7 +22,7 @@ namespace servers
             myPlot.Add.SignalXY(xs, ys);
             myPlot.Axes.DateTimeTicksBottom();
 
-            myPlot.SavePng("demo.png", 400, 300);
+            myPlot.SavePng("demo.png", 1400, 1300);
 
             Process.Start(new ProcessStartInfo("demo.png") { UseShellExecute = true });
         }
