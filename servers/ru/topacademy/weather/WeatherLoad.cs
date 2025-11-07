@@ -1,8 +1,8 @@
-﻿using ru.topacademy.server.sctructures.weak_load;
+﻿using ru.topacademy.weather.sctructures.weak_load;
 
-namespace ru.topacademy.server
+namespace ru.topacademy.weather
 {
-    class ServerLoad
+    class WeatherLoad
     {
         private List<WeakLoad> weakLoads = new List<WeakLoad>();
 

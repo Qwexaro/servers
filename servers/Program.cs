@@ -1,4 +1,4 @@
-﻿using ru.topacademy.server;
+﻿using ru.topacademy.weather;
 using ScottPlot;
 using System.Diagnostics;
 
@@ -8,12 +8,16 @@ namespace servers
     {
         public static void Main(string[] args)
         {
-            var sl = new ServerLoad();
-
-            var rand = new Random();
-
-            //for(int i = 1; i < 7; i++) sl.addDay(DateTime.Now + new TimeSpan(i, 0, 0, 0), rand.Next(100));
-
+            var sl = new WeatherLoad();
+            
+            sl.addDay(new DateTime(2025, 10, 7), 21);
+            sl.addDay(new DateTime(2025, 10, 8), 23);
+            sl.addDay(new DateTime(2025, 10, 9), 19);
+            sl.addDay(new DateTime(2025, 10, 10), 19);
+            sl.addDay(new DateTime(2025, 10, 11), 21);
+            sl.addDay(new DateTime(2025, 10, 12), 19);
+            sl.addDay(new DateTime(2025, 10, 13), 17);
+            sl.addDay(new DateTime(2025, 10, 14), 17);
 
 
             var myPlot = new Plot();

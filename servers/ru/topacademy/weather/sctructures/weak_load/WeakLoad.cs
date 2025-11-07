@@ -1,4 +1,4 @@
-﻿namespace ru.topacademy.server.sctructures.weak_load
+﻿namespace ru.topacademy.weather.sctructures.weak_load
 {
     struct WeakLoad
     {
