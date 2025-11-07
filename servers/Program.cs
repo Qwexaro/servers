@@ -11,10 +11,17 @@ namespace servers
             var sl = new ServerLoad();
 
             sl.addDay(new DateTime(2025, 10, 13), 20);
-            sl.addDay(new DateTime(2025, 10, 14), 50);
-            sl.addDay(new DateTime(2025, 10, 15), 10);
-            sl.addDay(new DateTime(2025, 10, 16), 30);
-            sl.addDay(new DateTime(2025, 10, 17), 70);
+            //sl.addDay(new DateTime(2025, 10, 14), 50);
+            //sl.addDay(new DateTime(2025, 10, 15), 10);
+            //sl.addDay(new DateTime(2025, 10, 16), 30);
+            //sl.addDay(new DateTime(2025, 10, 17), 70);
+
+            for(int i = 1; i < 50; i++)
+            {
+                sl.addDay(DateTime.Now + new TimeSpan(i, 0, 0, 0), i);
+
+                Console.WriteLine(new TimeSpan(i, 0, 0, 0));
+            }
 
             var myPlot = new Plot();
 
