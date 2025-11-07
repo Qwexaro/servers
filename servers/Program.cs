@@ -26,11 +26,15 @@ namespace servers
             
             double[] ys = sl.getLoads();
 
-            myPlot.Add.SignalXY(xs, ys);
+            myPlot.Add.SignalXY(xs, ys).LegendText = "Диаграмма отображения температуры за неделю";
+
+            myPlot.YLabel("Температура");
+            
+            myPlot.XLabel("Дни");
             
             myPlot.Axes.DateTimeTicksBottom();
 
-            myPlot.SavePng("weather_forecast.png", 1400, 1300);
+            myPlot.SavePng("weather_forecast.png", 700, 700);
 
             Process.Start(new ProcessStartInfo("weather_forecast.png") { UseShellExecute = true });
         }
