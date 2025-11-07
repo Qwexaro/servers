@@ -17,9 +17,11 @@ namespace servers
             var myPlot = new Plot();
 
             DateTime[] xs = sl.getDates();
+            
             double[] ys = sl.getLoads();
 
             myPlot.Add.SignalXY(xs, ys);
+            
             myPlot.Axes.DateTimeTicksBottom();
 
             myPlot.SavePng("demo.png", 1400, 1300);
