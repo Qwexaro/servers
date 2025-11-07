@@ -10,18 +10,9 @@ namespace servers
         {
             var sl = new ServerLoad();
 
-            sl.addDay(new DateTime(2025, 10, 13), 20);
-            //sl.addDay(new DateTime(2025, 10, 14), 50);
-            //sl.addDay(new DateTime(2025, 10, 15), 10);
-            //sl.addDay(new DateTime(2025, 10, 16), 30);
-            //sl.addDay(new DateTime(2025, 10, 17), 70);
+            var rand = new Random();
 
-            for(int i = 1; i < 50; i++)
-            {
-                sl.addDay(DateTime.Now + new TimeSpan(i, 0, 0, 0), i);
-
-                Console.WriteLine(new TimeSpan(i, 0, 0, 0));
-            }
+            for(int i = 1; i < 7; i++) sl.addDay(DateTime.Now + new TimeSpan(i, 0, 0, 0), rand.Next(100));
 
             var myPlot = new Plot();
 
@@ -33,10 +24,7 @@ namespace servers
 
             myPlot.SavePng("demo.png", 400, 300);
 
-            Process.Start(new ProcessStartInfo("demo.png")
-            {
-                UseShellExecute = true
-            });
+            Process.Start(new ProcessStartInfo("demo.png") { UseShellExecute = true });
         }
     }
 }
